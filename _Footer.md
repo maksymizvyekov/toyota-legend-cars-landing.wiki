@@ -1,1 +1,0 @@
-I`ve created landing page about my favourite Toyota legend cars.
